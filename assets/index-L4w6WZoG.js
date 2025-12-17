@@ -1,0 +1,1 @@
+import{b as s,j as e}from"./index-jPibcY3B.js";function r(){const[t,n]=s.useState(0);return e.jsxs("h2",{onClick:()=>n(t+1),style:{cursor:"pointer"},children:["Count is: ",t]})}function c(){const[t,n]=s.useState(0),o=()=>{n(t+1)};return e.jsxs("div",{children:[e.jsx(r,{},t),e.jsx("button",{onClick:o,children:"Reset"})]})}export{c as default};
